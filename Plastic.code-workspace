@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../../Downloads/add_to_cart_v3-main/add_to_cart_v3-main/image"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "Plastic"
+	}
+}
